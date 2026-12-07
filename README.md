@@ -90,4 +90,7 @@ Code: MIT License (see `LICENSE`). Results, tables and figures: Creative Commons
 
 Please cite the article and this archive (see `CITATION.cff`).
 
-Archived on Zenodo: [https://doi.org/10.5281/zenodo.24914057](https://doi.org/10.5281/zenodo.24914057)
+Archived on Zenodo: [https://doi.org/10.5281/zenodo.24914057](https://doi.org/10.5281/zenodo.24914057).
+The Zenodo record holds this repository in two archives: `rashomon-inference-energy-1.0.0.zip` (everything except the
+test-set predictions) and `rashomon-inference-energy-1.0.0-test-predictions.zip` (`results/retime/preds/`). Unzip both
+into the same folder to recover the full layout.
