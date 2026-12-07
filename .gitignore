@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+energy/venv/
+energy/data/
+energy/results_quick/
+figures_out/
+.DS_Store

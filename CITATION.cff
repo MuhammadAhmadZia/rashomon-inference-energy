@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite it as below."
+title: "Replication package: Inference Energy Savings Hidden in the Rashomon Set of Boosted Trees"
+type: dataset
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-07"
+repository-code: "https://github.com/MuhammadAhmadZia/rashomon-inference-energy"
+authors:
+  - given-names: "Muhammad Ahmad"
+    family-names: "Zia"
+    affiliation: "The University of Lahore"
+    orcid: "https://orcid.org/0000-0002-3208-6246"
+  - given-names: "Atif"
+    family-names: "Ikram"
+    affiliation: "The University of Lahore"
+    orcid: "https://orcid.org/0000-0003-0784-0558"
+  - given-names: "Bassam"
+    family-names: "Elzaghmouri"
+    affiliation: "Al-Ahliyya Amman University"
+    orcid: "https://orcid.org/0000-0002-0844-9043"
+  - given-names: "Shamaila Rasheed"
+    family-names: "Mir"
+    affiliation: "University of Hail"
+  - given-names: "Imran Riaz"
+    family-names: "Hasrat"
+    affiliation: "The University of Lahore"
+  - given-names: "Muhammad"
+    family-names: "Naeem"
+    affiliation: "Mälardalen University"
+  - given-names: "Taher M."
+    family-names: "Ghazal"
+    affiliation: "Al-Ahliyya Amman University"
+keywords:
+  - green AI
+  - inference energy
+  - gradient boosting
+  - Rashomon set
+  - RAPL
