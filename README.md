@@ -1,5 +1,7 @@
 # Inference Energy Savings Hidden in the Rashomon Set of Boosted Trees
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24914057.svg)](https://doi.org/10.5281/zenodo.24914057)
+
 Replication package for the article
 
 > Zia, M.A.; Ikram, A.; Elzaghmouri, B.; Mir, S.R.; Hasrat, I.R.; Naeem, M.; Ghazal, T.M.
@@ -86,4 +88,6 @@ Code: MIT License (see `LICENSE`). Results, tables and figures: Creative Commons
 
 ## How to cite
 
-Please cite the article and this archive; see `CITATION.cff`. Archived on Zenodo: DOI to be added on release.
+Please cite the article and this archive (see `CITATION.cff`).
+
+Archived on Zenodo: [https://doi.org/10.5281/zenodo.24914057](https://doi.org/10.5281/zenodo.24914057)

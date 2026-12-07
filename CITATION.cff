@@ -5,6 +5,7 @@ type: dataset
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-07"
+doi: "10.5281/zenodo.24914057"
 repository-code: "https://github.com/MuhammadAhmadZia/rashomon-inference-energy"
 authors:
   - given-names: "Muhammad Ahmad"
