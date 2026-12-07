@@ -1,0 +1,10 @@
+eps,lib,lat_ratio_rs_over_mo,dAUC_rs_minus_mo,rs_noninferior_0_01
+0.001,catboost,1.003,-0.001,1.0
+0.001,lightgbm,1.529,-0.001,1.0
+0.001,xgboost,1.044,0.001,1.0
+0.005,catboost,0.98,-0.001,1.0
+0.005,lightgbm,1.157,0.0,1.0
+0.005,xgboost,1.107,0.001,1.0
+0.01,catboost,0.977,-0.0,1.0
+0.01,lightgbm,1.455,0.003,1.0
+0.01,xgboost,1.168,0.001,1.0

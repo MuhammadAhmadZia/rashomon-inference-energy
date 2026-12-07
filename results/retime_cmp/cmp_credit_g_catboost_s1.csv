@@ -1,0 +1,4 @@
+dataset,lib,split,source,model_id,val_auc_diff,rt_latB_p50_us_row,rt_lat1_p50_us
+credit_g,catboost,1,rs,45,0.0,0.8428686548711539,209.2455033562146
+credit_g,catboost,1,mo,96,0.0,1.1005332005709079,337.69399669836275
+credit_g,catboost,1,mo,65,0.0,0.8120678742784548,209.93999714846723

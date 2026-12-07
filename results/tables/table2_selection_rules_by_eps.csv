@@ -1,0 +1,7 @@
+eps,rule,cells,median_speedup_B,p90_speedup_B,share_ge_1_3x,median_speedup_1,median_dAUC,worst_dAUC,noninferior_0_01,noninferior_eps
+0.001,cheapest_latency,72.0,1.381,7.343,0.5,1.029,0.0,-0.005,1.0,0.486
+0.001,fewest_nodes,72.0,1.171,6.792,0.444,1.018,0.0,-0.005,1.0,0.5
+0.005,cheapest_latency,72.0,4.179,20.479,0.889,1.459,-0.003,-0.01,0.972,0.486
+0.005,fewest_nodes,72.0,3.906,19.378,0.875,1.301,-0.003,-0.011,0.931,0.472
+0.01,cheapest_latency,72.0,4.76,23.373,0.903,1.342,-0.006,-0.016,0.653,0.653
+0.01,fewest_nodes,72.0,3.92,24.118,0.903,1.287,-0.006,-0.015,0.569,0.569

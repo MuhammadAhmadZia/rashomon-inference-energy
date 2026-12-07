@@ -1,0 +1,82 @@
+MACHINE {'cpu_model': 'Intel(R) Core(TM) i5-8500 CPU @ 3.00GHz', 'logical_cpus': 6, 'kernel': '7.0.0-44-generic', 'os': 'PRETTY_NAME="Ubuntu 26.04 LTS"', 'governor_cpu0': 'powersave', 'intel_no_turbo': '0', 'rapl_domains': 'intel-rapl:0=package-0, intel-rapl:0:0=core, intel-rapl:0:1=uncore, intel-rapl:0:2=dram, intel-rapl:1=psys'}
+RAW rows 3590 models 359 rounds 5 | median CV of net J/1k across rounds 0.024
+batch1024: Pidle med 1.41 W | Ppkg med 16.63 W | net J/1k med 0.0184 [min 0.0043 max 1.4140] | pkg J/1k med 0.0202 | us/pred med 1.23 [min 0.35 max 94.16] | dram J/1k med 0.0007
+  log-log slope net energy vs latency 1.013 | spearman 0.993
+single: Pidle med 1.41 W | Ppkg med 16.39 W | net J/1k med 1.6837 [min 0.4231 max 3.6354] | pkg J/1k med 1.9362 | us/pred med 121.52 [min 35.70 max 256.86] | dram J/1k med 0.0741
+  log-log slope net energy vs latency 0.965 | spearman 0.886
+T6 energy selection (excl credit_g):
+                                     n  er_net_med  er_net_p90  share_ge1.3  er_pkg_med  lr_med  kWh_saved_per_1e9_net_med  frac_pkg_saved_med
+mode      rule             eps                                                                                                                
+batch1024 cheapest_latency 0.001  72.0      1.3093      6.2144       0.5000      1.3058  1.3155                     0.0011              0.2328
+                           0.005  72.0      4.1387     17.9683       0.9028      4.1091  4.0374                     0.0198              0.7566
+                           0.010  72.0      5.4153     20.4325       0.9306      5.4346  5.5564                     0.0198              0.8158
+          fewest_nodes     0.001  72.0      1.1634      4.5493       0.4583      1.1785  1.1616                     0.0006              0.1514
+                           0.005  72.0      3.6574     16.9791       0.8750      3.6498  3.7756                     0.0158              0.7259
+                           0.010  72.0      4.5751     19.4810       0.9306      4.5810  4.6436                     0.0162              0.7770
+single    cheapest_latency 0.001  72.0      1.0367      1.8025       0.2778      1.0304  1.0322                     0.0190              0.0295
+                           0.005  72.0      1.2533      2.4341       0.4722      1.2728  1.2436                     0.0866              0.2142
+                           0.010  72.0      1.2693      2.6409       0.4722      1.2728  1.2639                     0.0848              0.2143
+          fewest_nodes     0.001  72.0      1.0115      1.6563       0.2917      1.0192  1.0211                     0.0063              0.0188
+                           0.005  72.0      1.2205      2.1221       0.4722      1.2358  1.2286                     0.0777              0.1908
+                           0.010  72.0      1.2139      2.6409       0.4583      1.2126  1.2146                     0.0784              0.1753
+BY LIB eps0.005 cheapest:
+                    er_net     p90     lr
+mode      lib                            
+batch1024 catboost   2.048   3.431  2.017
+          lightgbm  10.236  23.303  9.649
+          xgboost    4.792  16.771  4.977
+single    catboost   1.036   1.090  1.037
+          lightgbm   2.036   2.852  2.053
+          xgboost    1.415   1.965  1.388
+rho(latency ratio, energy ratio) batch 0.999 single 0.990
+T7 net energy ratio eps0.005 cheapest batch:
+lib              catboost  lightgbm  xgboost
+dataset                                     
+adult                1.66      9.82     2.64
+bank_marketing       1.44     16.56    18.64
+credit_default       1.60     11.55     5.26
+credit_g             1.00      1.00     1.00
+electricity          2.40      5.63     3.44
+grid_stability       2.16      7.81     4.28
+magic_telescope      2.35     10.65    13.00
+online_shoppers      1.67     14.58     5.25
+phoneme              3.27      1.00     7.58
+CROSS-MACHINE spearman Colab vs Linux latency: batch 0.983 single 0.703 | median ratio Colab/Linux batch 1.67
+SETS (excl credit_g, per split): eps 0.001: size med 5 [IQR 3-8], spread max/min med 3.4, p90 12.2 | eps 0.005: size med 41 [IQR 20-48], spread max/min med 14.9, p90 47.8 | eps 0.01: size med 72 [IQR 48-82], spread max/min med 29.2, p90 56.8
+LAT (excl credit_g):
+                           n   same    spB     p90  ge1.3    sp1   nodes   dAUC  worst   NI01  NIeps
+eps   rule                                                                                          
+0.001 cheapest_latency  72.0  0.389  1.381   7.343  0.500  1.029   1.309  0.000 -0.005  1.000  0.486
+      fewest_nodes      72.0  0.347  1.171   6.792  0.444  1.018   1.554  0.000 -0.005  1.000  0.500
+0.005 cheapest_latency  72.0  0.056  4.179  20.479  0.889  1.459   5.195 -0.003 -0.010  0.972  0.486
+      fewest_nodes      72.0  0.028  3.906  19.378  0.875  1.301   9.122 -0.003 -0.011  0.931  0.472
+0.010 cheapest_latency  72.0  0.042  4.760  23.373  0.903  1.342   9.877 -0.006 -0.016  0.653  0.653
+      fewest_nodes      72.0  0.000  3.920  24.118  0.903  1.287  18.038 -0.006 -0.015  0.569  0.569
+LAT BY LIB eps0.005 cheapest:
+             n   same    spB     p90  ge1.3    sp1  nodes   dAUC  worst   NI01  NIeps
+lib                                                                                  
+catboost  24.0  0.000  1.851   3.419  0.833  1.072  3.747 -0.003 -0.010  0.958  0.417
+lightgbm  24.0  0.083  9.095  23.753  0.917  2.530  8.694 -0.003 -0.008  0.958  0.500
+xgboost   24.0  0.083  4.971  19.353  0.917  1.614  5.425 -0.003 -0.007  1.000  0.542
+LAT credit_g eps0.005 cheapest: {'n': 9.0, 'same': 0.889, 'spB': 1.0, 'p90': 1.153, 'ge1.3': 0.111, 'sp1': 1.0, 'nodes': 1.0, 'dAUC': 0.0, 'worst': -0.01, 'NI01': 0.889, 'NIeps': 0.889}
+LAT grid eps0.005 cheapest: {'n': 9.0, 'same': 0.0, 'spB': 4.283, 'p90': 12.224, 'ge1.3': 1.0, 'sp1': 1.482, 'nodes': 9.056, 'dAUC': -0.004, 'worst': -0.007, 'NI01': 1.0, 'NIeps': 0.333}
+ATTR median rho:
+lib                catboost  lightgbm  xgboost
+factor                                        
+colsample_bytree        NaN     -0.01    -0.14
+depth                  0.42       NaN      NaN
+l2_leaf_reg            0.10       NaN      NaN
+learning_rate         -0.57     -0.56    -0.56
+max_depth               NaN      0.17     0.18
+min_child_samples       NaN      0.10      NaN
+min_child_weight        NaN       NaN     0.29
+n_estimators           0.72      0.88     0.85
+n_trees                0.72      0.88     0.85
+num_leaves              NaN      0.29      NaN
+reg_lambda              NaN     -0.00     0.03
+subsample              0.02     -0.12    -0.12
+total_nodes            0.66      0.83     0.78
+RSvsMO: eps 0.001 ratio med 1.049 IQR 0.893-1.700, mo>=1.3x 0.431, rs>=1.3x 0.208, dAUC -0.0001, NI 1.000 | eps 0.005 ratio med 1.020 IQR 0.856-1.288, mo>=1.3x 0.250, rs>=1.3x 0.167, dAUC 0.0005, NI 1.000 | eps 0.01 ratio med 1.083 IQR 0.926-1.442, mo>=1.3x 0.306, rs>=1.3x 0.111, dAUC 0.0006, NI 1.000
+RSvsMO lib eps0.005: {'catboost': 0.98, 'lightgbm': 1.157, 'xgboost': 1.107} | HV med {'catboost': 1.02, 'lightgbm': 1.091, 'xgboost': 1.02} overall 1.041 share>1 0.792
+VAL-TEST gap by dataset: {'adult': 0.0021, 'bank_marketing': 0.0061, 'credit_default': 0.0085, 'credit_g': 0.0455, 'electricity': 0.0018, 'grid_stability': 0.0025, 'magic_telescope': 0.0061, 'online_shoppers': 0.0064, 'phoneme': 0.0091}
+COUNTS main 9720 mohpo 9720 | train_s total h main 5.6 mohpo 3.9

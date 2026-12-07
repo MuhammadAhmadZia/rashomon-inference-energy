@@ -1,0 +1,10 @@
+dataset,catboost,lightgbm,xgboost
+adult,1.66,9.82,2.64
+bank_marketing,1.44,16.56,18.64
+credit_default,1.6,11.55,5.26
+credit_g,1.0,1.0,1.0
+electricity,2.4,5.63,3.44
+grid_stability,2.16,7.81,4.28
+magic_telescope,2.35,10.65,13.0
+online_shoppers,1.67,14.58,5.25
+phoneme,3.27,1.0,7.58

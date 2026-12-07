@@ -18,7 +18,8 @@ budget, and re-measures 359 selected models with Intel RAPL energy counters on a
 |---|---|
 | `notebooks/` | Google Colab pipeline. `rashomon_free_speed_pipeline.ipynb` runs Stages 0–14 (data, random search, Rashomon sets, re-timing, non-inferiority tests, NSGA-II baseline, fair comparison, figures and tables). |
 | `energy/` | Bare-metal energy measurement: `measure_energy.py` (RAPL package and DRAM counters), `setup.sh` (pinned environment) and `selected_models.txt` (the 359 configurations measured). |
-| `results/` | Raw and processed results: search-phase timings of every model, re-timing rounds, MO-HPO trials, statistical tests, tables and the raw RAPL energy readings. |
+| `results/` | Raw and processed results: search-phase timings of every model, re-timing rounds, MO-HPO trials and Optuna journals, test predictions used in the DeLong tests, statistical tests, tables and the raw RAPL energy readings. See `results/README.md` for every file and column. |
+| `logs/` | Machine and package versions recorded at the start of each Colab session, and the progress logs of the long runs. |
 | `figures/` | All figures of the article, numbered as in the manuscript. |
 | `scripts/` | `method_figures.py`, which draws Figures 1 and 2. |
 

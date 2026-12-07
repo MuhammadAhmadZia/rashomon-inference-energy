@@ -1,0 +1,5 @@
+dataset,lib,split,source,model_id,val_auc_diff,rt_latB_p50_us_row,rt_lat1_p50_us
+credit_g,xgboost,0,rs,91,0.0,1.4804375005894599,204.79999875533395
+credit_g,xgboost,0,rs,53,0.0,2.231929684626266,215.70749959209934
+credit_g,xgboost,0,mo,84,0.0,1.3003417969059683,204.29849973879755
+credit_g,xgboost,0,mo,95,0.0,1.0130073242464732,202.99699826864526

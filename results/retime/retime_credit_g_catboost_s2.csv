@@ -1,0 +1,2 @@
+dataset,lib,split,config_id,val_auc_retrain,test_auc_retrain,val_auc_diff,rt_latB_p50_us_row,rt_latB_p95_us_row,rt_lat1_p50_us,rt_lat1_p95_us,rt_latB_round_cv
+credit_g,catboost,2,22,0.7816666666666666,0.766547619047619,0.0,1.122720703961022,1.3374999475956881,350.1310056890361,430.0923992559546,0.023531518255690824

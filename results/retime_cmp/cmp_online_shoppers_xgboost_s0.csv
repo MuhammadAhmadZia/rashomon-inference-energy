@@ -1,0 +1,7 @@
+dataset,lib,split,source,model_id,val_auc_diff,rt_latB_p50_us_row,rt_lat1_p50_us
+online_shoppers,xgboost,0,rs,16,0.0,1.3208422871002767,208.30099674640223
+online_shoppers,xgboost,0,rs,34,0.0,2.0059282235251885,206.2385028693825
+online_shoppers,xgboost,0,rs,44,0.0,1.4902226546098518,212.18100300757214
+online_shoppers,xgboost,0,mo,101,0.0,0.8567841831563783,270.63150264439173
+online_shoppers,xgboost,0,mo,60,0.0,1.143777833334525,273.82400003261864
+online_shoppers,xgboost,0,mo,69,0.0,2.1897392556979867,226.66050062980503

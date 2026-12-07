@@ -1,0 +1,13 @@
+mode,rule,eps,cells,median_energy_ratio_pkg,median_energy_ratio_net,median_latency_ratio,median_kWh_saved_per_billion_net
+batch1024,cheapest_latency,0.001,72,1.3058,1.3093,1.3155,0.0011
+batch1024,cheapest_latency,0.005,72,4.1091,4.1387,4.0374,0.0198
+batch1024,cheapest_latency,0.01,72,5.4346,5.4153,5.5564,0.0198
+batch1024,fewest_nodes,0.001,72,1.1785,1.1634,1.1616,0.0006
+batch1024,fewest_nodes,0.005,72,3.6498,3.6574,3.7756,0.0158
+batch1024,fewest_nodes,0.01,72,4.581,4.5751,4.6436,0.0162
+single,cheapest_latency,0.001,72,1.0304,1.0367,1.0322,0.019
+single,cheapest_latency,0.005,72,1.2728,1.2533,1.2436,0.0866
+single,cheapest_latency,0.01,72,1.2728,1.2693,1.2639,0.0848
+single,fewest_nodes,0.001,72,1.0192,1.0115,1.0211,0.0063
+single,fewest_nodes,0.005,72,1.2358,1.2205,1.2286,0.0777
+single,fewest_nodes,0.01,72,1.2126,1.2139,1.2146,0.0784

@@ -1,0 +1,5 @@
+dataset,lib,split,source,model_id,val_auc_diff,rt_latB_p50_us_row,rt_lat1_p50_us
+phoneme,lightgbm,2,rs,7,0.0,6.318008789030216,55.698999858577736
+phoneme,lightgbm,2,mo,112,0.0,8.074258788681732,57.48999865318183
+phoneme,lightgbm,2,mo,80,0.0,5.301815430236445,52.992500059190206
+phoneme,lightgbm,2,mo,55,0.0,77.14921777335348,178.08250049711205

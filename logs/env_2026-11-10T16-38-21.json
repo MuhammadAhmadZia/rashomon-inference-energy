@@ -1,0 +1,14 @@
+{
+  "time_utc": "2026-11-10T16:38:21.747357+00:00",
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "n_cpus": 2,
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "lightgbm": "4.6.0",
+  "xgboost": "3.4.1",
+  "catboost": "1.2.10",
+  "optuna": "5.0.0"
+}

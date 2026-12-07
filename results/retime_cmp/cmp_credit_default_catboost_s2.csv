@@ -1,0 +1,7 @@
+dataset,lib,split,source,model_id,val_auc_diff,rt_latB_p50_us_row,rt_lat1_p50_us
+credit_default,catboost,2,rs,17,0.0,1.2043696315799934,367.66199991689064
+credit_default,catboost,2,rs,28,0.0,0.9709628905341106,354.25250098342076
+credit_default,catboost,2,rs,22,0.0,1.1855625032808348,350.4845008137636
+credit_default,catboost,2,mo,65,0.0,0.7865126931960731,218.25000294484198
+credit_default,catboost,2,mo,66,0.0,1.1641586894484135,344.68199737602845
+credit_default,catboost,2,mo,99,0.0,1.5586376953535819,381.6009993897751

@@ -1,0 +1,10 @@
+dataset,rows,features,categorical,positive_rate
+adult,48842,14,8,0.239
+bank_marketing,45211,16,9,0.117
+credit_default,30000,23,0,0.221
+credit_g,1000,20,13,0.3
+electricity,45312,8,1,0.425
+grid_stability,10000,12,0,0.362
+magic_telescope,19020,10,0,0.352
+online_shoppers,12330,17,2,0.155
+phoneme,5404,5,0,0.293
