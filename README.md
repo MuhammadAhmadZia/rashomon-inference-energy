@@ -23,7 +23,7 @@ budget, and re-measures 359 selected models with Intel RAPL energy counters on a
 | `results/` | Raw and processed results: search-phase timings of every model, re-timing rounds, MO-HPO trials and Optuna journals, test predictions used in the DeLong tests, statistical tests, tables and the raw RAPL energy readings. See `results/README.md` for every file and column. |
 | `logs/` | Machine and package versions recorded at the start of each Colab session, and the progress logs of the long runs. |
 | `figures/` | All figures of the article, numbered as in the manuscript. |
-| `scripts/` | `method_figures.py`, which draws Figures 1 and 2. |
+| `scripts/` | `method_figures.py`, which draws the study pipeline and energy measurement schematics, and `bootstrap_intervals.py`, which computes the 95% bootstrap intervals of the pooled medians. |
 
 ## Software
 

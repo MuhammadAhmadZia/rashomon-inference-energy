@@ -1,0 +1,5 @@
+quantity,runs,median,ci95_low,ci95_high
+"net energy ratio, batch",72,4.1387,2.9307,5.2544
+"net energy ratio, single row",72,1.2533,1.1066,1.4614
+batch speedup,72,4.1791,3.0058,7.1286
+test AUC difference,72,-0.0032,-0.0037,-0.0028
