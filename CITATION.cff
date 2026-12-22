@@ -29,9 +29,6 @@ authors:
   - given-names: "Muhammad"
     family-names: "Naeem"
     affiliation: "Mälardalen University"
-  - given-names: "Taher M."
-    family-names: "Ghazal"
-    affiliation: "Al-Ahliyya Amman University"
 keywords:
   - green AI
   - inference energy
