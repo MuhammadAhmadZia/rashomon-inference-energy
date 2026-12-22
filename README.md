@@ -5,7 +5,7 @@
 Replication package for the article
 
 > Zia, M.A.; Ikram, A.; Elzaghmouri, B.; Mir, S.R.; Hasrat, I.R.; Naeem, M.
-> *Inference Energy Savings Hidden in the Rashomon Set of Boosted Trees.* Submitted to *Energies* (MDPI), 2026.
+> *Inference Energy Savings Hidden in the Rashomon Set of Boosted Trees.* 2026.
 
 The study asks whether the near-optimal gradient-boosted tree models that a routine hyperparameter search already
 produces (the Rashomon set) differ enough in inference cost to save energy without giving up accuracy. It trains
